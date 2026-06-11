@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 1 - Introduction to Java & Setup</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0a0e1a;
+    --card:#111827;
+    --card2:#1a2235;
+    --border:#24344f;
+    --orange:#f89820;
+    --blue:#4dabf7;
+    --green:#69db7c;
+    --text:#e8edf5;
+    --muted:#98a6b8;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.8;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-family:'Syne',sans-serif;
+    font-size:3rem;
+    color:var(--orange);
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:var(--muted);
+    font-size:1.1rem;
+}
+
+.section{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:18px;
+    padding:30px;
+    margin-bottom:25px;
+}
+
+.section h2{
+    color:var(--orange);
+    margin-bottom:15px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+.card{
+    background:var(--card2);
+    padding:20px;
+    border-radius:12px;
+    border:1px solid var(--border);
+}
+
+.card h3{
+    color:var(--orange);
+    margin-bottom:10px;
+}
+
+.code{
+    background:#000;
+    padding:20px;
+    border-radius:12px;
+    overflow:auto;
+    margin-top:15px;
+}
+
+pre{
+    color:var(--green);
+    font-size:14px;
+}
+
+.exercise{
+    background:var(--card2);
+    padding:15px;
+    border-radius:10px;
+    margin:10px 0;
+}
+
+.flow{
+    text-align:center;
+    font-size:20px;
+    font-weight:600;
+    padding:20px;
+    background:var(--card2);
+    border-radius:12px;
+    margin-top:15px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th,td{
+    border:1px solid var(--border);
+    padding:12px;
+}
+
+th{
+    background:var(--card2);
+    color:var(--orange);
+}
+
+.footer{
+    text-align:center;
+    color:var(--muted);
+    padding:25px;
+}
+
+ul{
+    padding-left:20px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="hero">
+    <h1>☕ Day 1 - Introduction to Java & Setup</h1>
+    <p>Learn Java Fundamentals, JVM Architecture, Setup Environment and Build Your First Java Program.</p>
+</div>
+
+<div class="section">
+    <h2>🌍 What is Java?</h2>
+
+    <p>
+        Java is a high-level, object-oriented programming language developed by Sun Microsystems in 1995.
+        It is one of the world's most popular programming languages and is used for web applications,
+        Android applications, enterprise software, desktop applications, banking systems, cloud solutions and more.
+    </p>
+
+    <br>
+
+    <p>
+        Java follows the famous principle:
+        <strong>"Write Once, Run Anywhere (WORA)"</strong>
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>☕ Created in 1995</h3>
+            <p>Developed by James Gosling.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔒 Secure</h3>
+            <p>Widely used in banking and enterprise systems.</p>
+        </div>
+
+        <div class="card">
+            <h3>📱 Platform Independent</h3>
+            <p>Runs on Windows, Linux and Mac.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎓 Beginner Friendly</h3>
+            <p>Excellent language for learning OOP.</p>
+        </div>
+
+    </div>
+</div>
+
+<div class="section">
+    <h2>⭐ Features of Java</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Object Oriented</h3>
+            <p>Everything revolves around classes and objects.</p>
+        </div>
+
+        <div class="card">
+            <h3>Portable</h3>
+            <p>Runs on different operating systems.</p>
+        </div>
+
+        <div class="card">
+            <h3>Robust</h3>
+            <p>Strong memory management and exception handling.</p>
+        </div>
+
+        <div class="card">
+            <h3>Secure</h3>
+            <p>Provides a secure execution environment.</p>
+        </div>
+
+    </div>
+</div>
+
+<div class="section">
+    <h2>⚙ JDK vs JRE vs JVM</h2>
+
+    <div class="flow">
+        JDK ➜ JRE ➜ JVM
+    </div>
+
+    <br>
+
+    <div class="card">
+        <h3>JDK (Java Development Kit)</h3>
+        <p>Used by developers to write, compile and debug Java programs.</p>
+    </div>
+
+    <br>
+
+    <div class="card">
+        <h3>JRE (Java Runtime Environment)</h3>
+        <p>Provides libraries and runtime support to execute Java applications.</p>
+    </div>
+
+    <br>
+
+    <div class="card">
+        <h3>JVM (Java Virtual Machine)</h3>
+        <p>Executes Java Bytecode and makes Java platform independent.</p>
+    </div>
+
+</div>
+
+<div class="section">
+    <h2>🔄 Java Program Execution Flow</h2>
+
+    <div class="flow">
+        HelloWorld.java
+        <br>⬇<br>
+        javac Compiler
+        <br>⬇<br>
+        HelloWorld.class
+        <br>⬇<br>
+        JVM
+        <br>⬇<br>
+        Output
+    </div>
+</div>
+
+<div class="section">
+    <h2>🛠 Java Installation Steps</h2>
+
+    <div class="exercise">1. Download JDK from Oracle Website.</div>
+    <div class="exercise">2. Install the JDK.</div>
+    <div class="exercise">3. Set JAVA_HOME Environment Variable.</div>
+    <div class="exercise">4. Verify Installation using terminal.</div>
+
+    <div class="code">
+<pre>
+java -version
+javac -version
+</pre>
+    </div>
+</div>
+
+<div class="section">
+
+    <h2>🚀 Your First Java Program</h2>
+
+    <div class="code">
+<pre>
+public class HelloWorld {
+
+    public static void main(String[] args) {
+
+        System.out.println("Hello World");
+        System.out.println("Welcome to Java");
+
+    }
+
+}
+</pre>
+    </div>
+
+    <br>
+
+    <h3>📤 Output</h3>
+
+    <div class="code">
+<pre>
+Hello World
+Welcome to Java
+</pre>
+    </div>
+
+    <br>
+
+    <h3>⚙ Compile & Run</h3>
+
+    <div class="code">
+<pre>
+javac HelloWorld.java
+java HelloWorld
+</pre>
+    </div>
+
+</div>
+
+<div class="section">
+
+    <h2>🔍 Understanding Every Keyword</h2>
+
+    <table>
+
+        <tr>
+            <th>Keyword</th>
+            <th>Explanation</th>
+        </tr>
+
+        <tr>
+            <td>public</td>
+            <td>Allows access from anywhere.</td>
+        </tr>
+
+        <tr>
+            <td>class</td>
+            <td>Blueprint used to create objects.</td>
+        </tr>
+
+        <tr>
+            <td>HelloWorld</td>
+            <td>Name of the class and file.</td>
+        </tr>
+
+        <tr>
+            <td>static</td>
+            <td>Allows execution without object creation.</td>
+        </tr>
+
+        <tr>
+            <td>void</td>
+            <td>No value is returned.</td>
+        </tr>
+
+        <tr>
+            <td>main()</td>
+            <td>Starting point of program execution.</td>
+        </tr>
+
+        <tr>
+            <td>String[] args</td>
+            <td>Stores command-line arguments.</td>
+        </tr>
+
+        <tr>
+            <td>System</td>
+            <td>Predefined Java class.</td>
+        </tr>
+
+        <tr>
+            <td>out</td>
+            <td>Standard output stream.</td>
+        </tr>
+
+        <tr>
+            <td>println()</td>
+            <td>Prints text and moves to next line.</td>
+        </tr>
+
+        <tr>
+            <td>;</td>
+            <td>Ends a Java statement.</td>
+        </tr>
+
+    </table>
+
+</div>
+<!-- 
+<div class="section">
+
+    <h2>📝 Line by Line Explanation</h2>
+
+    <div class="exercise">
+        <strong>Line 1:</strong> public class HelloWorld<br>
+        Creates a class named HelloWorld.
+    </div>
+
+    <div class="exercise">
+        <strong>Line 2:</strong> {<br>
+        Start of class block.
+    </div>
+
+    <div class="exercise">
+        <strong>Line 3:</strong> public static void main(String[] args)<br>
+        Main method where execution begins.
+    </div>
+
+    <div class="exercise">
+        <strong>Line 4:</strong> {<br>
+        Start of method block.
+    </div>
+
+    <div class="exercise">
+        <strong>Line 5:</strong> System.out.println("Hello World");<br>
+        Prints Hello World.
+    </div>
+
+    <div class="exercise">
+        <strong>Line 6:</strong> System.out.println("Welcome to Java");<br>
+        Prints Welcome to Java.
+    </div>
+
+    <div class="exercise">
+        <strong>Line 7 & 8:</strong> }<br>
+        End of method and class.
+    </div>
+
+</div> -->
+
+<div class="section">
+    <h2>⚠ Common Beginner Mistakes</h2>
+
+    <div class="exercise">❌ Missing semicolon (;)</div>
+    <div class="exercise">❌ Wrong spelling of main()</div>
+    <div class="exercise">❌ Missing curly braces</div>
+    <div class="exercise">❌ File name different from class name</div>
+    <div class="exercise">❌ Using Println instead of println</div>
+
+</div>
+
+<div class="section">
+    <h2>🎯 Interview Questions</h2>
+
+    <div class="exercise">What is Java?</div>
+    <div class="exercise">What is JVM?</div>
+    <div class="exercise">Difference between JDK, JRE and JVM?</div>
+    <div class="exercise">Why is main() called entry point?</div>
+    <div class="exercise">Difference between print() and println()?</div>
+    <div class="exercise">What is Bytecode?</div>
+</div>
+
+<div class="section">
+    <h2>✏ Practice Exercises</h2>
+
+    <div class="exercise">
+        Create MyProfile.java and print Name, College and City.
+    </div>
+
+    <div class="exercise">
+        Create Welcome.java and print welcome message in 5 lines.
+    </div>
+
+    <div class="exercise">
+        Create StudentProfile.java and print student details.
+    </div>
+
+    <div class="exercise">
+        Create FavouriteThings.java and print your favorite movie, food and place.
+    </div>
+
+    <div class="exercise">
+        Create CollegeInfo.java and print department, year and college name.
+    </div>
+
+</div>
+
+<div class="section">
+    <h2>📚 Day 1 Summary</h2>
+
+    <ul>
+        <li>✔ Java is platform independent.</li>
+        <li>✔ Java follows Write Once Run Anywhere.</li>
+        <li>✔ JDK is used for development.</li>
+        <li>✔ JRE provides runtime environment.</li>
+        <li>✔ JVM executes bytecode.</li>
+        <li>✔ Program execution starts from main().</li>
+        <li>✔ Java source file uses .java extension.</li>
+        <li>✔ Compilation generates .class file.</li>
+    </ul>
+
+</div>
+
+</div>
+
+<div class="footer">
+    Day 1 Completed ✅ | Next Topic: Variables & Data Types
+</div>
+
+</body>
+</html>
